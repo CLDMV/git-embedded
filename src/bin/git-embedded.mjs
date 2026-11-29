@@ -110,8 +110,13 @@ process.on("uncaughtException", (error) => {
 	process.exit(1);
 });
 
+// commander treats a leading `-V` / `--version` as an unknown option, and a command alias can't be
+// a flag, so map the two flags onto the `version` command before parsing.
+const argv = [...process.argv];
+if (argv[2] === "-V" || argv[2] === "--version") argv[2] = "version";
+
 try {
-	await program.parseAsync(process.argv);
+	await program.parseAsync(argv);
 } catch (err) {
 	if (err && (err.code === "commander.helpDisplayed" || err.code === "commander.help" || err.code === "commander.version")) {
 		process.exit(0);
