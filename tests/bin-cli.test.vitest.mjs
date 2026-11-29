@@ -131,11 +131,13 @@ describe("git-embedded bin entry", () => {
 		expect(addedListeners()).toHaveLength(1);
 	});
 
-	it.each([["-V"], ["--version"]])("looks up the command by its %s alias when commander rejects the flag", async (flag) => {
+	it.each([["-V"], ["--version"]])("prints the versions for the %s flag, like the version command", async (flag) => {
 		const res = await runCli([flag]);
-		expect(res.code).toBe(1);
-		expect(res.stdout).toContain("Usage: git-embedded version");
-		expect(res.stderr).toContain("error:");
+		expect(res.code).toBeNull();
+		expect(res.stdout).toContain("@cldmv/git-embedded");
+		expect(res.stdout).toContain(`node ${process.version.replace(/^v/, "")}`);
+		expect(res.stdout).toContain(`platform ${process.platform}`);
+		expect(res.stderr).toBe("");
 	});
 
 	it("shows root help and the error for an unknown command", async () => {
