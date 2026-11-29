@@ -17,9 +17,8 @@ import { self, context } from "@cldmv/slothlet/runtime";
 
 export const spec = {
 	command: "version",
-	aliases: ["-V", "--version"],
-	description: "Print git-embedded, node, and platform versions.",
-	examples: ["$ git-embedded version"]
+	description: "Print git-embedded, node, and platform versions. `-V` and `--version` run it too.",
+	examples: ["$ git-embedded version", "$ git-embedded --version"]
 };
 
 export function run() {
