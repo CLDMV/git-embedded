@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/git-embedded
- *	@Filename: /tests/bin-cli.test.vitest.mjs
+ *	@Filename: tests/bin-cli.test.vitest.mjs
  *	@Date: 2026-11-07T22:31:21-08:00 (1794119481)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-07T22:33:54-08:00 (1794119634)
+ *	@Last modified time: 2026-12-04T20:33:41-08:00 (1796445221)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
