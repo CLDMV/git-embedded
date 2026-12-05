@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/git-embedded
- *	@Filename: /tests/bin-cli.test.vitest.mjs
+ *	@Filename: tests/bin-cli.test.vitest.mjs
  *	@Date: 2026-11-07T22:31:21-08:00 (1794119481)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-07T22:33:54-08:00 (1794119634)
+ *	@Last modified time: 2026-12-04T20:33:41-08:00 (1796445221)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
@@ -131,11 +131,13 @@ describe("git-embedded bin entry", () => {
 		expect(addedListeners()).toHaveLength(1);
 	});
 
-	it.each([["-V"], ["--version"]])("looks up the command by its %s alias when commander rejects the flag", async (flag) => {
+	it.each([["-V"], ["--version"]])("prints the versions for the %s flag, like the version command", async (flag) => {
 		const res = await runCli([flag]);
-		expect(res.code).toBe(1);
-		expect(res.stdout).toContain("Usage: git-embedded version");
-		expect(res.stderr).toContain("error:");
+		expect(res.code).toBeNull();
+		expect(res.stdout).toContain("@cldmv/git-embedded");
+		expect(res.stdout).toContain(`node ${process.version.replace(/^v/, "")}`);
+		expect(res.stdout).toContain(`platform ${process.platform}`);
+		expect(res.stderr).toBe("");
 	});
 
 	it("shows root help and the error for an unknown command", async () => {
