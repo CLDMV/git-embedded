@@ -57,7 +57,9 @@ Run inside the parent repo (the one that holds the embedded gitlinks):
 ```bash
 git embedded doctor          # inspect environment; takes no action
 git embedded install-hooks   # install hooks into this repo's .git/hooks
-git embedded uninstall-hooks # remove hooks installed by this CLI
+git embedded uninstall-hooks # remove hooks installed by this CLI, and restore the embedded-repo advice
+git embedded init            # install-hooks, then silence git's 'embedded git repository' advice
+git embedded deinit          # the undo of init: uninstall-hooks plus restoring the advice
 ```
 
 ### Guard behavior (config knobs)
@@ -78,6 +80,8 @@ Two-part keys like these can never collide with the per-child registry entries (
 - **Dispatcher present but missing required entries** — offers to add the missing symlinks (with explicit confirmation), then installs per-repo hooks.
 - **Foreign hook manager detected** (Husky, lefthook, simple-git-hooks, pre-commit) — refuses to install and prints instructions for hand-integrating, since clobbering those tools' generated files would be reverted on their next run.
 - **Non-conforming dispatcher / bare `.githooks/`** — refuses and prints integration options; the CLI never rewrites someone else's dispatcher.
+
+`deinit` is the mirror of `init`. It removes the per-repo hooks and unsets `advice.addEmbeddedRepo` in the repo's local config, but only when the local value is still `false` (what `init` writes); a value you set yourself is left alone. `uninstall-hooks` restores the advice the same way. The global dispatcher that `install-hooks` may have set up is shared by every repo on the machine, so neither command touches it.
 
 ### Flags
 
