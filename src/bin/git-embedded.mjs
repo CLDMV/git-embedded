@@ -2,13 +2,13 @@
 /**
  *
  *	@Project: @cldmv/git-embedded
- *	@Filename: /src/bin/git-embedded.mjs
+ *	@Filename: src/bin/git-embedded.mjs
  *	@Date: 2026-05-24T21:13:00-07:00 (1779682380)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-08T00:15:17-08:00 (1794125717)
+ *	@Last modified time: 2026-12-04T20:33:41-08:00 (1796445221)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
@@ -110,8 +110,13 @@ process.on("uncaughtException", (error) => {
 	process.exit(1);
 });
 
+// commander treats a leading `-V` / `--version` as an unknown option, and a command alias can't be
+// a flag, so map the two flags onto the `version` command before parsing.
+const argv = [...process.argv];
+if (argv[2] === "-V" || argv[2] === "--version") argv[2] = "version";
+
 try {
-	await program.parseAsync(process.argv);
+	await program.parseAsync(argv);
 } catch (err) {
 	if (err && (err.code === "commander.helpDisplayed" || err.code === "commander.help" || err.code === "commander.version")) {
 		process.exit(0);
