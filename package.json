@@ -95,7 +95,7 @@
 		"marked-terminal": "^8.0.1"
 	},
 	"devDependencies": {
-		"@cldmv/configs": "^1.7.0",
+		"@cldmv/configs": "^1.7.1",
 		"@cldmv/eslint-plugin-jsonv": "^1.0.3",
 		"@cldmv/fix-headers": "^2.6.4",
 		"@cldmv/jsonv": "^1.0.2",
