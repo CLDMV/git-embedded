@@ -11,7 +11,7 @@ Manage embedded git repositories (anonymous gitlinks) without `.gitmodules`. Pro
 ### Latest: v1.2.1 (December 2026)
 
 - **`--version` and `-V` work** — both flags print the git-embedded, Node.js and platform versions like the `version` command, instead of printing help and exiting 1 ([#140](https://github.com/CLDMV/git-embedded/pull/140)).
-- **Tooling refresh** — development dependencies move to `@cldmv/fix-headers` 2.6.3, `@cldmv/vitest-runner` 1.11.6 and vitest 5.1.2, file headers are restamped, and the CI workflows are synced to the current templates; no runtime dependency changed ([#142](https://github.com/CLDMV/git-embedded/pull/142)).
+- **Tooling refresh** — development dependencies move to `@cldmv/fix-headers` 2.6.4, `@cldmv/vitest-runner` 2.0.2, `@cldmv/configs` 1.7.0 and vitest 5.1.2, file headers are restamped, and the CI workflows are synced to the current templates; no runtime dependency changed ([#142](https://github.com/CLDMV/git-embedded/pull/142)).
 - [View full v1.2.1 Changelog](https://github.com/CLDMV/git-embedded/blob/master/docs/changelog/v1/v1.2.1.md)
 
 ### Recent Releases
