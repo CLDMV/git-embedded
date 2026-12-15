@@ -8,19 +8,17 @@ Manage embedded git repositories (anonymous gitlinks) without `.gitmodules`. Pro
 
 ## ✨ What's New
 
-### Latest: v1.3.0 (December 2026)
+### Latest: v1.3.1 (December 2026)
 
-- **`deinit` command** — the full undo of `init`: removes the per-repo hooks and restores git's 'embedded git repository' advice. `uninstall-hooks` now restores the advice too, only when it is still `false` ([#42](https://github.com/CLDMV/git-embedded/issues/42)).
-- **`--version` and `-V` work** — both flags print the git-embedded, Node.js and platform versions like the `version` command, instead of printing help and exiting 1 ([#140](https://github.com/CLDMV/git-embedded/pull/140)).
-- **Tooling refresh** — development dependencies move to `@cldmv/fix-headers` 2.6.4, `@cldmv/vitest-runner` 2.0.2, `@cldmv/configs` 1.7.0 and vitest 5.1.2, file headers are restamped, and the CI workflows are synced to the current templates; no runtime dependency changed ([#142](https://github.com/CLDMV/git-embedded/pull/142)).
-- [View full v1.3.0 Changelog](https://github.com/CLDMV/git-embedded/blob/master/docs/changelog/v1/v1.3.0.md)
+- **Test runner bump, no runtime change** — `@cldmv/vitest-runner` moves to 2.2.2, which loads `flatted` from its own dependencies and passes a `--config` through to the coverage merge ([#157](https://github.com/CLDMV/git-embedded/pull/157), [#159](https://github.com/CLDMV/git-embedded/pull/159)). Dev dependency only; the published package is unchanged.
+- [View full v1.3.1 Changelog](https://github.com/CLDMV/git-embedded/blob/master/docs/changelog/v1/v1.3.1.md)
 
 ### Recent Releases
 
+- **v1.3.0** (December 2026) — `deinit` command, `uninstall-hooks` restores the embedded-repository advice, and `--version` / `-V` print the versions (#150, #140) ([Changelog](https://github.com/CLDMV/git-embedded/blob/master/docs/changelog/v1/v1.3.0.md))
 - **v1.2.0** (November 2026) — the CLI is built from `src/bin/` into `dist/` with tsup, and the runtime and development Node.js floors are separated (#125, #122) ([Changelog](https://github.com/CLDMV/git-embedded/blob/master/docs/changelog/v1/v1.2.0.md))
 - **v1.1.13** (October 2026) — `engines.node` raised to `>=22.15.0` to match `@cldmv/slothlet` 3.22, and tests restore `process.env` in place for Node.js 26.11; no published file changed (#103, #104) ([Changelog](https://github.com/CLDMV/git-embedded/blob/master/docs/changelog/v1/v1.1.13.md))
 - **v1.1.12** (October 2026) — header tooling on `@cldmv/fix-headers` 2.2.0 (`@Last modified by` now follows content edits only) with `@cldmv/configs` 1.2.4, and a complete changelog history from v1.0.0; no CLI code, hook, published file or runtime dependency changed (#90, #91, #94) ([Changelog](https://github.com/CLDMV/git-embedded/blob/master/docs/changelog/v1/v1.1.12.md))
-- **v1.1.11** (October 2026) — the CI `✅ Required PR Check` mirror job runs on every path instead of being skipped on in-repo PRs, plus lockfile updates (#85, #86, #88) ([Changelog](https://github.com/CLDMV/git-embedded/blob/master/docs/changelog/v1/v1.1.11.md))
 
 📚 **For complete version history, see [docs/changelog/](https://github.com/CLDMV/git-embedded/tree/master/docs/changelog/) and the [GitHub Releases](https://github.com/CLDMV/git-embedded/releases).**
 
