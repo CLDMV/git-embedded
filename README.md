@@ -8,17 +8,17 @@ Manage embedded git repositories (anonymous gitlinks) without `.gitmodules`. Pro
 
 ## ✨ What's New
 
-### Latest: v1.3.1 (December 2026)
+### Latest: v1.3.2 (December 2026)
 
-- **Test runner bump, no runtime change** — `@cldmv/vitest-runner` moves to 2.2.2, which loads `flatted` from its own dependencies and passes a `--config` through to the coverage merge ([#157](https://github.com/CLDMV/git-embedded/pull/157), [#159](https://github.com/CLDMV/git-embedded/pull/159)). Dev dependency only; the published package is unchanged.
-- [View full v1.3.1 Changelog](https://github.com/CLDMV/git-embedded/blob/master/docs/changelog/v1/v1.3.1.md)
+- **Dev tooling only** — `@cldmv/fix-headers` 2.9.0, `@cldmv/configs` 1.8.1 and `@cldmv/vitest-runner` 2.2.4 ([#161](https://github.com/CLDMV/git-embedded/pull/161), [#163](https://github.com/CLDMV/git-embedded/pull/163), [#164](https://github.com/CLDMV/git-embedded/pull/164), [#165](https://github.com/CLDMV/git-embedded/pull/165), [#167](https://github.com/CLDMV/git-embedded/pull/167)). No runtime code changed.
+- [View full v1.3.2 Changelog](https://github.com/CLDMV/git-embedded/blob/master/docs/changelog/v1/v1.3.2.md)
 
 ### Recent Releases
 
+- **v1.3.1** (December 2026) — `@cldmv/vitest-runner` 2.2.2 (dev dependency only); no runtime change ([Changelog](https://github.com/CLDMV/git-embedded/blob/master/docs/changelog/v1/v1.3.1.md))
 - **v1.3.0** (December 2026) — `deinit` command, `uninstall-hooks` restores the embedded-repository advice, and `--version` / `-V` print the versions (#150, #140) ([Changelog](https://github.com/CLDMV/git-embedded/blob/master/docs/changelog/v1/v1.3.0.md))
 - **v1.2.0** (November 2026) — the CLI is built from `src/bin/` into `dist/` with tsup, and the runtime and development Node.js floors are separated (#125, #122) ([Changelog](https://github.com/CLDMV/git-embedded/blob/master/docs/changelog/v1/v1.2.0.md))
 - **v1.1.13** (October 2026) — `engines.node` raised to `>=22.15.0` to match `@cldmv/slothlet` 3.22, and tests restore `process.env` in place for Node.js 26.11; no published file changed (#103, #104) ([Changelog](https://github.com/CLDMV/git-embedded/blob/master/docs/changelog/v1/v1.1.13.md))
-- **v1.1.12** (October 2026) — header tooling on `@cldmv/fix-headers` 2.2.0 (`@Last modified by` now follows content edits only) with `@cldmv/configs` 1.2.4, and a complete changelog history from v1.0.0; no CLI code, hook, published file or runtime dependency changed (#90, #91, #94) ([Changelog](https://github.com/CLDMV/git-embedded/blob/master/docs/changelog/v1/v1.1.12.md))
 
 📚 **For complete version history, see [docs/changelog/](https://github.com/CLDMV/git-embedded/tree/master/docs/changelog/) and the [GitHub Releases](https://github.com/CLDMV/git-embedded/releases).**
 
