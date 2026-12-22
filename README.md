@@ -10,7 +10,7 @@ Manage embedded git repositories (anonymous gitlinks) without `.gitmodules`. Pro
 
 ### Latest: v1.3.2 (December 2026)
 
-- **Dev tooling only** — `@cldmv/fix-headers` 2.8.0, `@cldmv/configs` 1.8.0 and `@cldmv/vitest-runner` 2.2.4 ([#161](https://github.com/CLDMV/git-embedded/pull/161), [#163](https://github.com/CLDMV/git-embedded/pull/163), [#164](https://github.com/CLDMV/git-embedded/pull/164), [#165](https://github.com/CLDMV/git-embedded/pull/165)). No runtime code changed.
+- **Dev tooling only** — `@cldmv/fix-headers` 2.9.0, `@cldmv/configs` 1.8.1 and `@cldmv/vitest-runner` 2.2.4 ([#161](https://github.com/CLDMV/git-embedded/pull/161), [#163](https://github.com/CLDMV/git-embedded/pull/163), [#164](https://github.com/CLDMV/git-embedded/pull/164), [#165](https://github.com/CLDMV/git-embedded/pull/165), [#167](https://github.com/CLDMV/git-embedded/pull/167)). No runtime code changed.
 - [View full v1.3.2 Changelog](https://github.com/CLDMV/git-embedded/blob/master/docs/changelog/v1/v1.3.2.md)
 
 ### Recent Releases
